@@ -79,7 +79,7 @@ const leadershipExperiences: ExperienceItem[] = [
           href="https://umanitoba.ca/asper/programs-of-study/presidents-student-leadership-program"
           target="_blank"
           rel="noreferrer"
-          className="text-sky-300 underline decoration-sky-300/40 underline-offset-4 transition-colors hover:text-sky-200"
+          className="text-link underline decoration-link/40 underline-offset-4 transition-colors hover:text-link/80"
         >
           President&apos;s Student Leadership Program
         </a>
@@ -103,9 +103,9 @@ function ExperienceRow({
   experience: ExperienceItem
 }) {
   return (
-    <details className="group border-t border-white/10 first:border-t-0">
+    <details className="group border-t border-foreground/10 first:border-t-0">
       <summary className="flex cursor-pointer list-none items-start gap-3 py-4 [&::-webkit-details-marker]:hidden">
-        <span className="relative h-8 w-8 shrink-0 overflow-hidden rounded-lg bg-white/10">
+        <span className="relative h-8 w-8 shrink-0 overflow-hidden rounded-lg bg-foreground/10">
           <Image
             src={experience.logo}
             alt=""
@@ -115,18 +115,18 @@ function ExperienceRow({
           />
         </span>
         <span className="min-w-0 flex-1">
-          <span className="block text-sm font-medium text-white sm:text-base">
+          <span className="block text-sm font-medium text-foreground sm:text-base">
             {experience.title}
           </span>
-          <span className="mt-0.5 block text-xs text-white/40 sm:text-sm">
+          <span className="mt-0.5 block text-xs text-foreground/40 sm:text-sm">
             {experience.organization}
           </span>
         </span>
-        <span className="shrink-0 text-xs text-white/35">
+        <span className="shrink-0 text-xs text-foreground/35">
           {experience.duration}
         </span>
       </summary>
-      <p className="pb-4 pl-11 text-sm leading-6 text-white/50">
+      <p className="pb-4 pl-11 text-sm leading-6 text-foreground/50">
         {experience.description}
       </p>
     </details>
@@ -138,30 +138,30 @@ export default function Experiences() {
     <section id="experience" className="px-5 py-16 sm:px-6 sm:py-20 lg:px-8">
       <div className="mx-auto max-w-6xl">
         <div className="mb-8 flex items-center justify-between gap-5">
-          <h2 className="text-3xl text-white sm:text-4xl">Experience</h2>
+          <h2 className="text-3xl text-foreground sm:text-4xl">Experience</h2>
           <a
             href="mailto:mtarmishaw14@gmail.com?subject=Resume request"
-            className="text-sm text-sky-300 transition-colors hover:text-sky-200"
+            className="text-sm text-link transition-colors hover:text-link/80"
           >
             Request résumé <span aria-hidden="true">→</span>
           </a>
         </div>
 
         <div className="grid gap-4 lg:grid-cols-2">
-          <div className="rounded-2xl border border-white/10 bg-white/[0.045] p-4 sm:p-5">
-            <h3 className="mb-1 text-lg text-white">Professional</h3>
+          <div className="rounded-2xl border border-foreground/10 bg-foreground/[0.045] p-4 sm:p-5">
+            <h3 className="mb-1 text-lg text-foreground">Professional</h3>
             {professionalExperiences.map((experience) => (
               <ExperienceRow key={experience.title} experience={experience} />
             ))}
           </div>
 
-          <div className="rounded-2xl border border-white/10 bg-white/[0.045] p-4 sm:p-5">
-            <h3 className="mb-1 text-lg text-white">
+          <div className="rounded-2xl border border-foreground/10 bg-foreground/[0.045] p-4 sm:p-5">
+            <h3 className="mb-1 text-lg text-foreground">
               Leadership &amp; Community Building
             </h3>
-            <details className="group border-t border-white/10 first:border-t-0">
+            <details className="group border-t border-foreground/10 first:border-t-0">
               <summary className="flex cursor-pointer list-none items-start gap-3 py-4 [&::-webkit-details-marker]:hidden">
-                <span className="relative h-8 w-8 shrink-0 overflow-hidden rounded-lg bg-white/10">
+                <span className="relative h-8 w-8 shrink-0 overflow-hidden rounded-lg bg-foreground/10">
                   <Image
                     src="/logos/bits_and_bytes_logo.png"
                     alt=""
@@ -171,23 +171,23 @@ export default function Experiences() {
                   />
                 </span>
                 <span className="min-w-0 flex-1">
-                  <span className="block text-sm font-medium text-white sm:text-base">
+                  <span className="block text-sm font-medium text-foreground sm:text-base">
                     Bits and Bytes Association
                   </span>
-                  <span className="mt-0.5 block text-xs text-white/40 sm:text-sm">
+                  <span className="mt-0.5 block text-xs text-foreground/40 sm:text-sm">
                     President · Treasurer · Web Developer · Vice President
                   </span>
                 </span>
-                <span className="shrink-0 text-xs text-white/35">
+                <span className="shrink-0 text-xs text-foreground/35">
                   December 2023 - Present
                 </span>
               </summary>
-              <ol className="mb-4 ml-4 border-l border-white/15 pl-7">
+              <ol className="mb-4 ml-4 border-l border-foreground/15 pl-7">
                 {bbaRoles.map(([role, duration]) => (
                   <li key={`${role}-${duration}`} className="relative pb-4 last:pb-0">
-                    <span className="absolute -left-[1.95rem] top-1.5 h-2 w-2 rounded-full bg-white/35" />
-                    <p className="text-sm text-white/75">{role}</p>
-                    <p className="mt-0.5 text-xs text-white/35">{duration}</p>
+                    <span className="absolute -left-[1.95rem] top-1.5 h-2 w-2 rounded-full bg-foreground/35" />
+                    <p className="text-sm text-foreground/75">{role}</p>
+                    <p className="mt-0.5 text-xs text-foreground/35">{duration}</p>
                   </li>
                 ))}
               </ol>
@@ -200,19 +200,19 @@ export default function Experiences() {
 
         <div className="mt-16 grid items-center gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/40">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-foreground/40">
               Fun stuff
             </p>
-            <h2 className="mt-2 text-2xl text-white sm:text-3xl">
+            <h2 className="mt-2 text-2xl text-foreground sm:text-3xl">
               Hackathons &amp; sidequests
             </h2>
-            <p className="mt-3 max-w-md text-sm leading-6 text-white/45 sm:text-base">
+            <p className="mt-3 max-w-md text-sm leading-6 text-foreground/45 sm:text-base">
               15+ events, three first-place finishes, and journeys across
               Canada and San Francisco.
             </p>
             <Link
               href="/sidequests"
-              className="mt-4 inline-flex items-center gap-2 text-sm font-medium text-sky-300 transition-colors hover:text-sky-200"
+              className="mt-4 inline-flex items-center gap-2 text-sm font-medium text-link transition-colors hover:text-link/80"
             >
               Check out my sidequests
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -240,7 +240,7 @@ export default function Experiences() {
               <Link
                 key={src}
                 href="/sidequests"
-                className="group relative aspect-[4/3] overflow-hidden rounded-xl border border-white/10 bg-white/5"
+                className="group relative aspect-[4/3] overflow-hidden rounded-xl border border-foreground/10 bg-foreground/5"
                 aria-label={`View ${alt}`}
               >
                 <Image
@@ -250,8 +250,8 @@ export default function Experiences() {
                   className="object-cover opacity-45 transition duration-300 group-hover:scale-105 group-hover:opacity-65"
                   sizes="(min-width: 1024px) 190px, 33vw"
                 />
-                <span className="absolute inset-0 flex items-center justify-center bg-black/20">
-                  <Icon className="h-4 w-4 text-white/70 sm:h-5 sm:w-5" aria-hidden="true" />
+                <span className="absolute inset-0 flex items-center justify-center bg-background/20">
+                  <Icon className="h-4 w-4 text-foreground/70 sm:h-5 sm:w-5" aria-hidden="true" />
                 </span>
               </Link>
             ))}
@@ -260,22 +260,22 @@ export default function Experiences() {
 
         <footer
           id="contact"
-          className="mt-16 flex flex-col gap-5 border-t border-white/10 pt-7 sm:flex-row sm:items-center sm:justify-between"
+          className="mt-16 flex flex-col gap-5 border-t border-foreground/10 pt-7 sm:flex-row sm:items-center sm:justify-between"
         >
           <div>
-            <p className="text-sm text-white/80">Let&apos;s build something badass.</p>
-            <p className="mt-1 text-xs text-white/35">
+            <p className="text-sm text-foreground/80">Let&apos;s build something badass.</p>
+            <p className="mt-1 text-xs text-foreground/35">
               Available for Fall 2026 and Winter 2027 opportunities.
             </p>
           </div>
           <a
             href="mailto:mtarmishaw14@gmail.com"
-            className="inline-flex h-9 w-fit items-center justify-center rounded-lg bg-white px-4 text-sm font-medium text-black transition-colors hover:bg-white/85"
+            className="inline-flex h-9 w-fit items-center justify-center rounded-lg bg-foreground px-4 text-sm font-medium text-background transition-colors hover:bg-foreground/85"
           >
             Let's talk
           </a>
         </footer>
-        <div className="mt-7 text-xs text-white/25">
+        <div className="mt-7 text-xs text-foreground/25">
           © {new Date().getFullYear()} McCauley Armishaw
         </div>
       </div>

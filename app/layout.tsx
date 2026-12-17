@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Gloock, Raleway } from 'next/font/google'
+import ThemeProvider from '@/components/ThemeProvider'
 import './globals.css'
 
 const gloock = Gloock({
@@ -29,11 +30,18 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body className={`${gloock.variable} ${raleway.variable}`}>
-        <div className="relative min-h-screen overflow-hidden">
-          <div className="relative z-10">{children}</div>
-        </div>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="dark"
+          enableSystem={false}
+          disableTransitionOnChange
+        >
+          <div className="relative min-h-screen overflow-hidden">
+            <div className="relative z-10">{children}</div>
+          </div>
+        </ThemeProvider>
       </body>
     </html>
   )

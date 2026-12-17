@@ -183,8 +183,8 @@ function SidequestImageCarousel({
         </CarouselContent>
         {images.length > 1 && (
           <>
-            <CarouselPrevious className="left-2 hidden border-white/20 bg-black/60 text-white hover:bg-black/80 sm:inline-flex" />
-            <CarouselNext className="right-2 hidden border-white/20 bg-black/60 text-white hover:bg-black/80 sm:inline-flex" />
+            <CarouselPrevious className="left-2 hidden border-foreground/20 bg-background/70 text-foreground hover:bg-background/90 hover:text-foreground sm:inline-flex" />
+            <CarouselNext className="right-2 hidden border-foreground/20 bg-background/70 text-foreground hover:bg-background/90 hover:text-foreground sm:inline-flex" />
           </>
         )}
       </Carousel>
@@ -200,8 +200,8 @@ function SidequestImageCarousel({
               className={cn(
                 'h-2.5 w-2.5 rounded-full transition-all',
                 index === currentIndex
-                  ? 'w-6 bg-white'
-                  : 'bg-white/35 hover:bg-white/60'
+                  ? 'w-6 bg-foreground'
+                  : 'bg-foreground/35 hover:bg-foreground/60'
               )}
             />
           ))}
@@ -214,11 +214,11 @@ function SidequestImageCarousel({
 export default function Sidequests() {
 
   return (
-    <section id="sidequests" className="overflow-x-hidden bg-[#111111] px-4 py-20 sm:px-6 lg:px-8">
+    <section id="sidequests" className="overflow-x-hidden bg-background px-4 py-20 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
         <div className="mb-12">
-          <h2 className="text-4xl font-bold text-white">Hackathons & Sidequests</h2>
-          <p className="mt-3 max-w-2xl text-lg text-gray-300">
+          <h2 className="text-4xl font-bold text-foreground">Hackathons & Sidequests</h2>
+          <p className="mt-3 max-w-2xl text-lg text-foreground/70">
             A visual gallery of my hackathons, sidequests, and journeys.
           </p>
         </div>
@@ -233,8 +233,8 @@ export default function Sidequests() {
                 imageFrameClassName={item.imageFrameClassName}
               />
               <div className="text-center">
-                <h3 className="text-xl font-semibold text-white">{item.title}</h3>
-                <p className="mt-1 text-sm text-gray-400">
+                <h3 className="text-xl font-semibold text-foreground">{item.title}</h3>
+                <p className="mt-1 text-sm text-foreground/55">
                   {item.location} | {item.status}
                 </p>
               </div>

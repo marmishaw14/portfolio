@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { usePathname, useRouter } from 'next/navigation'
+import ThemeToggle from '@/components/ThemeToggle'
 
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -46,9 +47,9 @@ export default function Navigation() {
     <nav
       className={`fixed top-0 z-50 w-full border-b transition-all duration-300 ${
         isMobileMenuOpen
-          ? 'border-white/10 bg-black/95 backdrop-blur-md'
+          ? 'border-foreground/10 bg-background/95 backdrop-blur-md'
           : isScrolled
-          ? 'border-white/10 bg-black/80 backdrop-blur-md'
+          ? 'border-foreground/10 bg-background/80 backdrop-blur-md'
           : 'border-transparent bg-transparent'
       }`}
     >
@@ -60,49 +61,54 @@ export default function Navigation() {
               setIsMobileMenuOpen(false)
               router.push('/')
             }}
-            className="text-sm font-medium text-white transition-opacity hover:opacity-75 sm:text-base"
+            className="text-sm font-medium text-foreground transition-opacity hover:opacity-75 sm:text-base"
           >
             McCauley Armishaw
           </button>
-          <div className="hidden items-center gap-7 md:flex">
-            {navItems.map((item) => (
+          <div className="flex items-center gap-7">
+            <div className="hidden items-center gap-7 md:flex">
+              {navItems.map((item) => (
+                <button
+                  key={item.id}
+                  onClick={() => scrollToSection(item.id)}
+                  className="text-sm text-foreground/45 transition-colors hover:text-foreground"
+                >
+                  {item.label}
+                </button>
+              ))}
+            </div>
+            <div className="flex items-center gap-2">
+              <ThemeToggle />
               <button
-                key={item.id}
-                onClick={() => scrollToSection(item.id)}
-                className="text-sm text-white/45 transition-colors hover:text-white"
+                type="button"
+                onClick={() => setIsMobileMenuOpen((prev) => !prev)}
+                className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-foreground/15 text-foreground md:hidden"
+                aria-label="Toggle navigation menu"
+                aria-expanded={isMobileMenuOpen}
               >
-                {item.label}
+                {isMobileMenuOpen ? (
+                  <span className="text-xl leading-none" aria-hidden="true">
+                    ×
+                  </span>
+                ) : (
+                  <span className="flex flex-col gap-1.5" aria-hidden="true">
+                    <span className="h-0.5 w-5 bg-current" />
+                    <span className="h-0.5 w-5 bg-current" />
+                    <span className="h-0.5 w-5 bg-current" />
+                  </span>
+                )}
               </button>
-            ))}
+            </div>
           </div>
-          <button
-            type="button"
-            onClick={() => setIsMobileMenuOpen((prev) => !prev)}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-white/15 text-white md:hidden"
-            aria-label="Toggle navigation menu"
-            aria-expanded={isMobileMenuOpen}
-          >
-            {isMobileMenuOpen ? (
-              <span className="text-xl leading-none" aria-hidden="true">
-                ×
-              </span>
-            ) : (
-              <span className="flex flex-col gap-1.5" aria-hidden="true">
-                <span className="h-0.5 w-5 bg-current" />
-                <span className="h-0.5 w-5 bg-current" />
-                <span className="h-0.5 w-5 bg-current" />
-              </span>
-            )}
-          </button>
         </div>
         {isMobileMenuOpen && (
-          <div className="border-t border-white/10 py-3 md:hidden">
+          <div className="border-t border-foreground/10 py-3 md:hidden">
             <div className="flex flex-col gap-2">
               {navItems.map((item) => (
                 <button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className="rounded-md px-2 py-2 text-left text-sm text-white/65 transition-colors hover:bg-white/10 hover:text-white"
+                  className="rounded-md px-2 py-2 text-left text-sm text-foreground/65 transition-colors hover:bg-foreground/10 hover:text-foreground"
                 >
                   {item.label}
                 </button>

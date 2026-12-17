@@ -54,16 +54,16 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="border-b border-white/10 px-5 py-16 sm:px-6 sm:py-20 lg:px-8"
+      className="border-b border-foreground/10 px-5 py-16 sm:px-6 sm:py-20 lg:px-8"
     >
       <div className="max-w-6xl mx-auto">
         <div className="mb-8 flex items-end justify-between gap-6">
           <div>
-            <h2 className="mt-2 text-3xl text-white sm:text-4xl">
+            <h2 className="mt-2 text-3xl text-foreground sm:text-4xl">
               Projects
             </h2>
           </div>
-          <p className="hidden max-w-xs text-right text-sm text-white/35 sm:block">
+          <p className="hidden max-w-xs text-right text-sm text-foreground/35 sm:block">
             Personal projects and hackathon builds.
           </p>
         </div>
@@ -72,7 +72,7 @@ export default function Projects() {
           {projects.map((project, index) => (
             <article
               key={project.title}
-              className={`group overflow-hidden rounded-2xl border border-white/10 bg-white/[0.045] transition-colors hover:border-white/20 hover:bg-white/[0.065] ${
+              className={`group overflow-hidden rounded-2xl border border-foreground/10 bg-foreground/[0.045] transition-colors hover:border-foreground/20 hover:bg-foreground/[0.065] ${
                 index === 0 ? 'md:col-span-2 lg:grid lg:grid-cols-[1.15fr_0.85fr]' : ''
               }`}
             >
@@ -99,23 +99,23 @@ export default function Projects() {
               </div>
               <div className="flex flex-col p-5 sm:p-6">
                 <div className="flex-1">
-                  <h3 className="text-xl text-white">
+                  <h3 className="text-xl text-foreground">
                     {project.title}
                   </h3>
-                  <p className="mb-5 mt-2 text-sm leading-6 text-white/50">
+                  <p className="mb-5 mt-2 text-sm leading-6 text-foreground/50">
                     {project.description}
                   </p>
                   <div className="mb-5 flex flex-wrap gap-2">
                     {project.technologies.slice(0, 4).map((tech) => (
                       <span
                         key={tech}
-                        className="rounded-full border border-sky-400/15 bg-sky-400/10 px-2.5 py-1 text-xs text-sky-200/80"
+                        className="rounded-full border border-link/20 bg-link/10 px-2.5 py-1 text-xs text-link"
                       >
                         {tech}
                       </span>
                     ))}
                     {project.technologies.length > 4 && (
-                      <span className="rounded-full border border-white/10 bg-white/5 px-2.5 py-1 text-xs text-white/45">
+                      <span className="rounded-full border border-foreground/10 bg-foreground/5 px-2.5 py-1 text-xs text-foreground/45">
                         +{project.technologies.length - 4}
                       </span>
                     )}
@@ -126,7 +126,7 @@ export default function Projects() {
                     href={project.github}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm font-medium text-white/50 transition-colors hover:text-white"
+                    className="inline-flex items-center gap-1.5 text-sm font-medium text-foreground/50 transition-colors hover:text-foreground"
                   >
                     GitHub
                     <ArrowUpRight className="h-3.5 w-3.5" />

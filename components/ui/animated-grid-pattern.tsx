@@ -123,7 +123,7 @@ export function AnimatedGridPattern({
       ref={containerRef}
       aria-hidden="true"
       className={cn(
-        "pointer-events-none absolute inset-0 h-full w-full stroke-white/25",
+        "pointer-events-none absolute inset-0 h-full w-full stroke-foreground/25",
         className
       )}
       {...props}

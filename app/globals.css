@@ -3,8 +3,6 @@
 @tailwind utilities;
 
 body {
-  color: rgb(255, 255, 255);
-  background: rgb(30, 30, 30);
   font-family: var(--font-raleway), 'Raleway', 'Inter', sans-serif;
 }
 
@@ -25,8 +23,9 @@ h6 {
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 0 0% 3.9%;
+    --background: 0 0% 98%;
+    --foreground: 0 0% 7%;
+    --link: 200 97% 32%;
     --card: 0 0% 100%;
     --card-foreground: 0 0% 3.9%;
     --popover: 0 0% 100%;
@@ -52,8 +51,9 @@ h6 {
     --radius: 0.5rem;
   }
   .dark {
-    --background: 0 0% 3.9%;
-    --foreground: 0 0% 98%;
+    --background: 0 0% 6.7%;
+    --foreground: 0 0% 100%;
+    --link: 199 95% 74%;
     --card: 0 0% 3.9%;
     --card-foreground: 0 0% 98%;
     --popover: 0 0% 3.9%;
