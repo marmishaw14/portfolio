@@ -19,7 +19,7 @@ type ExperienceItem = {
 const professionalExperiences: ExperienceItem[] = [
   {
     title: 'Software Developer Co-op',
-    organization: 'Manitoba Liquor & Lotteries',
+    organization: 'Manitoba Liquor & Lotteries Corporation',
     duration: 'January 2027 - April 2027',
     description:
       'Robotics Process Automation (RPA). Incoming Winter 2027.',
@@ -27,7 +27,7 @@ const professionalExperiences: ExperienceItem[] = [
   },
   {
     title: 'IT Business Analyst Intern',
-    organization: 'Manitoba Liquor & Lotteries',
+    organization: 'Manitoba Liquor & Lotteries Corporation',
     duration: 'May 2026 - August 2026',
     description:
       'Proposed use cases for incorporating AI into the architecture and analysis team. Built a prototype report with Power BI to analyze team trends, roadblocks, and value delivery. Did some data analysis and also some enterprise content migration.',
