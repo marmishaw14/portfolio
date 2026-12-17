@@ -91,7 +91,7 @@ const leadershipExperiences: ExperienceItem[] = [
 ]
 
 const bbaRoles = [
-  ['President', 'Aug 2026 - Present'],
+  ['President', 'Aug 2026 - Dec 2026'],
   ['Treasurer & Web Developer', 'Dec 2025 – Aug 2026'],
   ['President', 'Dec 2024 – Dec 2025'],
   ['Vice President', 'Dec 2023 – July 2024'],
