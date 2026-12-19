@@ -63,9 +63,6 @@ export default function Projects() {
               Projects
             </h2>
           </div>
-          <p className="hidden max-w-xs text-right text-sm text-foreground/35 sm:block">
-            Personal projects and hackathon builds.
-          </p>
         </div>
 
         <div className="grid gap-4 md:grid-cols-2">
