@@ -139,12 +139,6 @@ export default function Experiences() {
       <div className="mx-auto max-w-6xl">
         <div className="mb-8 flex items-center justify-between gap-5">
           <h2 className="text-3xl text-foreground sm:text-4xl">Experience</h2>
-          <a
-            href="mailto:mtarmishaw14@gmail.com?subject=Resume request"
-            className="text-sm text-link transition-colors hover:text-link/80"
-          >
-            Request résumé <span aria-hidden="true">→</span>
-          </a>
         </div>
 
         <div className="grid gap-4 lg:grid-cols-2">
@@ -263,17 +257,11 @@ export default function Experiences() {
           className="mt-16 flex flex-col gap-5 border-t border-foreground/10 pt-7 sm:flex-row sm:items-center sm:justify-between"
         >
           <div>
-            <p className="text-sm text-foreground/80">Let&apos;s build something badass.</p>
-            <p className="mt-1 text-xs text-foreground/35">
-              Available for Fall 2026 and Winter 2027 opportunities.
+            <p className="text-lg text-foreground/80">Let&apos;s build something badass.</p>
+            <p className="mt-1 text-lg text-foreground/35">
+              Searching for summer 2027 new grad opportunities!
             </p>
           </div>
-          <a
-            href="mailto:mtarmishaw14@gmail.com"
-            className="inline-flex h-9 w-fit items-center justify-center rounded-lg bg-foreground px-4 text-sm font-medium text-background transition-colors hover:bg-foreground/85"
-          >
-            Let's talk
-          </a>
         </footer>
         <div className="mt-7 text-xs text-foreground/25">
           © {new Date().getFullYear()} McCauley Armishaw
