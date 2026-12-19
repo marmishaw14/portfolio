@@ -59,16 +59,6 @@ export default function Hero() {
                   <Mail aria-hidden="true" />
                 </a>
               </Button>
-              <Button
-                asChild
-                variant="outline"
-                className="border-foreground/15 bg-foreground/5 text-foreground hover:bg-foreground/10 hover:text-foreground"
-              >
-                <a href="#projects">
-                  View projects
-                  <ArrowUpRight aria-hidden="true" />
-                </a>
-              </Button>
               <a
                 href="https://github.com/marmishaw14"
                 target="_blank"
