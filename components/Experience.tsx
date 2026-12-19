@@ -179,7 +179,7 @@ export default function Experiences() {
                   </span>
                 </span>
                 <span className="shrink-0 text-xs text-foreground/35">
-                  December 2023 - Present
+                  December 2023 - December 2026
                 </span>
               </summary>
               <ol className="mb-4 ml-4 border-l border-foreground/15 pl-7">
