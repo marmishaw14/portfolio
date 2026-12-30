@@ -142,14 +142,14 @@ export default function Experiences() {
         </div>
 
         <div className="grid gap-4 lg:grid-cols-2">
-          <div className="rounded-2xl border border-foreground/10 bg-foreground/[0.045] p-4 sm:p-5">
+          <div className="rounded-2xl border border-foreground/10 bg-white p-4 shadow-sm dark:bg-foreground/[0.045] dark:shadow-none sm:p-5">
             <h3 className="mb-1 text-lg text-foreground">Professional</h3>
             {professionalExperiences.map((experience) => (
               <ExperienceRow key={experience.title} experience={experience} />
             ))}
           </div>
 
-          <div className="rounded-2xl border border-foreground/10 bg-foreground/[0.045] p-4 sm:p-5">
+          <div className="rounded-2xl border border-foreground/10 bg-white p-4 shadow-sm dark:bg-foreground/[0.045] dark:shadow-none sm:p-5">
             <h3 className="mb-1 text-lg text-foreground">
               Leadership &amp; Community Building
             </h3>
