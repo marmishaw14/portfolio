@@ -107,7 +107,7 @@ export default function Hero() {
 
           <div className="mx-auto w-full max-w-sm lg:max-w-none">
             <div className="relative">
-              <div className="relative overflow-hidden rounded-3xl border border-foreground/10 bg-foreground/[0.06] p-3">
+              <div className="relative overflow-hidden rounded-3xl border border-foreground/10 bg-white p-3 shadow-sm dark:bg-foreground/[0.06] dark:shadow-none">
                 <ShineBorder
                   borderWidth={2}
                   duration={10}

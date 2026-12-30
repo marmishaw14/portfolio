@@ -1,14 +1,23 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useSyncExternalStore } from 'react'
 import { usePathname, useRouter } from 'next/navigation'
-import ThemeToggle from '@/components/ThemeToggle'
+import { useTheme } from 'next-themes'
+import { AnimatedThemeToggler } from '@/components/ui/animated-theme-toggler'
+
+const emptySubscribe = () => () => {}
 
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
   const router = useRouter()
   const pathname = usePathname()
+  const { resolvedTheme, setTheme } = useTheme()
+  const mounted = useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false
+  )
 
   useEffect(() => {
     const handleScroll = () => {
@@ -78,7 +87,12 @@ export default function Navigation() {
               ))}
             </div>
             <div className="flex items-center gap-2">
-              <ThemeToggle />
+              <AnimatedThemeToggler
+                variant="hexagon"
+                theme={mounted ? (resolvedTheme === 'dark' ? 'dark' : 'light') : 'dark'}
+                onThemeChange={setTheme}
+                className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-foreground/15 text-foreground/65 transition-colors hover:border-foreground/35 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground/40 [&_svg]:h-4 [&_svg]:w-4"
+              />
               <button
                 type="button"
                 onClick={() => setIsMobileMenuOpen((prev) => !prev)}

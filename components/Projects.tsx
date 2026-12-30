@@ -69,12 +69,12 @@ export default function Projects() {
           {projects.map((project, index) => (
             <article
               key={project.title}
-              className={`group overflow-hidden rounded-2xl border border-foreground/10 bg-foreground/[0.045] transition-colors hover:border-foreground/20 hover:bg-foreground/[0.065] ${
+              className={`group overflow-hidden rounded-2xl border border-foreground/10 bg-white shadow-sm transition-all hover:border-foreground/20 hover:shadow-md dark:bg-foreground/[0.045] dark:shadow-none dark:hover:bg-foreground/[0.065] ${
                 index === 0 ? 'md:col-span-2 lg:grid lg:grid-cols-[1.15fr_0.85fr]' : ''
               }`}
             >
               <div
-                className={`relative overflow-hidden bg-[#282333] ${
+                className={`relative overflow-hidden bg-foreground/[0.03] dark:bg-[#282333] ${
                   index === 0 ? 'h-64 sm:h-80 lg:h-full lg:min-h-[25rem]' : 'h-52 sm:h-60'
                 }`}
               >
